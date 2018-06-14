@@ -3,4 +3,4 @@ This Repository includes scripts that we use in order to get stock data from our
 
 As all of our suppliers use different formats, the process of converting them all is different in each case, ranging from FTP to email attachments.
 
-A sausage for the boy.
+We use the Amazon Merchant Transport Utility in order to upload our end product to Amazon.
