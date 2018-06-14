@@ -1,0 +1,2 @@
+This script is used to login to our Outlook and download the email attachments from our suppliers.
+The script is set to open Outlook beforehand as we have an issue with our StockMachine where the system will be prompted to select their profile, after trying various fixes from the internet, we decided to use this quick (If a little ugly) fix.
